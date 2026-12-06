@@ -37,4 +37,5 @@ for d in Data:
 
 print (w1,w2,b)
 x = (3,7)
-print (sigmoid (w1*x[0]+w2*x[1]+b))
+print (f"The weights are {w1} and {w2}")
+print (f"The probability of belonging to the cluster 1 for the input {x} is {sigmoid (w1*x[0]+w2*x[1]+b)}")
